@@ -29,3 +29,5 @@ Import `power_bi/insurance_powerbi.csv`. Follow `power_bi/Dashboard_Guide.txt` a
 - Section 4 uses Age as the single input feature and charges as the numeric target.
 - Section 5 uses the median of charges to define Low/High. The $60 threshold in the lecture belongs to its shopping dataset and is not suitable for insurance charges.
 - Neural network input is standardized to support model training.
+
+Task 2 - GitHub Commands Practice
