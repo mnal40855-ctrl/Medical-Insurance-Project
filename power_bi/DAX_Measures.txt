@@ -1,0 +1,17 @@
+Create these measures in Power BI (Modeling > New measure):
+
+Total Charges = SUM(insurance_powerbi[charges])
+
+Average Charges = AVERAGE(insurance_powerbi[charges])
+
+People Count = COUNTROWS(insurance_powerbi)
+
+Average BMI = AVERAGE(insurance_powerbi[bmi])
+
+Smoker Count = CALCULATE(COUNTROWS(insurance_powerbi), insurance_powerbi[smoker] = "yes")
+
+Non-Smoker Count = CALCULATE(COUNTROWS(insurance_powerbi), insurance_powerbi[smoker] = "no")
+
+High Charges Count = CALCULATE(COUNTROWS(insurance_powerbi), insurance_powerbi[Charges Group] = "High Charges")
+
+Power BI file to import: data/power_bi/insurance_powerbi.csv
