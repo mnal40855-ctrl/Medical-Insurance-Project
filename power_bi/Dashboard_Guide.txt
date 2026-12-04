@@ -1,0 +1,20 @@
+POWER BI DASHBOARD BUILD GUIDE
+
+1) Open Power BI Desktop.
+2) Home > Get Data > Text/CSV.
+3) Select power_bi/insurance_powerbi.csv and choose Load.
+4) Create these visuals:
+   - Card: Total Charges
+   - Card: Average Charges
+   - Card: People Count
+   - Clustered column chart: Axis = Smoker Status, Values = Average of charges
+   - Bar chart: Axis = Region, Values = Average of charges
+   - Line chart: X-axis = age, Y-axis = Average of charges
+   - Donut chart: Legend = Sex, Values = Count of rows
+   - Column chart: Axis = Age Group, Values = Average of charges
+   - Scatter chart: X = bmi, Y = charges, Legend = Smoker Status
+5) Add slicers for Region, Smoker Status, Sex, and Age Group.
+6) Add the DAX measures from DAX_Measures.txt for KPI cards.
+7) Save as Medical_Insurance_Dashboard.pbix.
+
+Note: This guide and import-ready CSV are provided. A native .pbix report must be saved inside Power BI Desktop.
